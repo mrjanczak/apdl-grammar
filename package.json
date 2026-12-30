@@ -1,0 +1,9 @@
+{
+  "name": "apdl-grammar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TextMate grammar for APDL (ANSYS Parametric Design Language)",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "vscode-oniguruma": "^2.0.1", "vscode-textmate": "^9.0.0" }
+}
